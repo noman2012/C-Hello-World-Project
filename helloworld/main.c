@@ -1,9 +1,10 @@
 #include <stdio.h>
 
 int main() {
-    printf("Hello World \n");
-    printf("I Want French Fries \n");
-    printf("And A Burger \n");
-    printf("With A Milkshake");
-    return 0;
+	int a = 3;
+	float b = 4.5;
+	double c = 5.25;
+	float sum = a + b + c;
+	printf("the sum of a, b, and c is %f", sum);
+	return 0;
 }
